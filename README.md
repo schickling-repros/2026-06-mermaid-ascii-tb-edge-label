@@ -53,4 +53,4 @@ This is valid Mermaid — the snippet renders correctly (all three labels) in [m
 
 ## Related Issue
 
-<!-- filled in after filing -->
+https://github.com/AlexanderGrooff/mermaid-ascii/issues/70
